@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Travel Planner Agent — UI Preview
 
 This repository runs a small Flask app that serves the AI Travel Planner UI.
@@ -44,3 +45,6 @@ If you want, I can:
 - Create a small screenshot for you to review.
 
 Tell me which option to do next.
+=======
+# Travel_Planner_Agent
+>>>>>>> ac0245f324ac3b2fbb3a2509fd43a25905105492
