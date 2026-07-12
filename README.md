@@ -44,6 +44,9 @@ Travel_Planner_Agent/
 │── requirements.txt
 │── README.md
 
+<img width="1905" height="917" alt="Screenshot 2026-07-12 160641" src="https://github.com/user-attachments/assets/df12bd93-f7d0-4446-96a5-c878f4c2afaa" />
+
+
 👩‍💻 Author
 
 Priyanka Sahu
